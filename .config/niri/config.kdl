@@ -21,7 +21,7 @@ workspace "9"
 workspace "10"
 
 input {
-    mod-key "Super"
+    mod-key "Alt"
     keyboard {
         xkb {
             layout "gb"
