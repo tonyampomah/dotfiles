@@ -25,7 +25,7 @@ input {
     keyboard {
         xkb {
             layout "gb"
-	    variant "mac"
+            variant "mac"
             model "apple"
             options "ctrl:nocaps"
             // If this section is empty, niri will fetch xkb settings
