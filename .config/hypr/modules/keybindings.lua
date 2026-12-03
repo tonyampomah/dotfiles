@@ -80,8 +80,8 @@ app("G", "hyprctl keyword general:gaps_in 10 && hyprctl keyword general:gaps_out
 
 -- Window management
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.float())
-app("Return", fileManager, "ALT + SHIFT")
-app("E", "wlogout", "ALT + SHIFT")
+app("Return", fileManager, mainMod .. " + SHIFT")
+app("E", "wlogout", mainMod .. " + SHIFT")
 
 -- Screenshot
 app("S", 'grim -g "$(slurp -d)" - | wl-copy', "ALT + SHIFT")
@@ -176,7 +176,7 @@ local applications = {
 }
 
 for key, command in pairs(applications) do
-    app(key, command, "ALT + SUPER")
+    app(key, command, mainMod .. " + ALT")
 end
 
 
