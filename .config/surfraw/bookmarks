@@ -39,7 +39,7 @@ staging.cms.arksolutions.it https://staging.cms.arksolutions.it/admin/auth/login
 staging.cms.newearswickmobility.co.uk https://staging.cms.newearswickmobility.co.uk/admin/auth/login
 staging.newearswickmobility.co.uk https://staging.newearswickmobility.co.uk/
 switch.theampomahs.local http://192.168.1.2/cgi-bin/dispatcher.cgi?cmd=0
-unraid.theampomahs.com https://unraid.theampomahs.com
+unraid http://192.168.1.3
 storybook.arksolutions.localhost http://storybook.arksolutions.localhost
 storybook.arksolutions.it https://storybook.arksolutions.it
 chatgpt https://chatgpt.com/
