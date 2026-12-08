@@ -5,7 +5,10 @@ require("modules.env")
 require("modules.monitors")
 
 -- General settings
--- require("modules.general")
+require("modules.general")
+
+-- Annimations configuration
+require("modules.annimations")
 
 -- Input configuration
 require("modules.input")

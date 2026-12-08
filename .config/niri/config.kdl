@@ -27,7 +27,7 @@ input {
             layout "gb"
             variant "mac"
             model "apple"
-            options "ctrl:nocaps"
+            options "altwin:swap_lalt_lwin,ctrl:nocaps"
             // If this section is empty, niri will fetch xkb settings
             // from org.freedesktop.locale1. You can control these using
             // localectl set-x11-keymap.
@@ -125,7 +125,7 @@ output "eDP-1" {
 // https://niri-wm.github.io/niri/Configuration:-Layout
 layout {
     // Set gaps around windows in logical pixels.
-    gaps 10
+    gaps 20
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left

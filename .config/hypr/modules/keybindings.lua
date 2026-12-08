@@ -2,7 +2,7 @@
 --#                                 KEYBINDINGS                                #
 --#############################################################################
 local mainMod = "SUPER"
-local terminal = "kitty"
+local terminal = "alacritty"
 local fileManager = "nautilus"
 local menu = "fuzzel"
 

@@ -18,7 +18,7 @@ hl.device({
     kb_variant = "mac",
     repeat_rate = 60,
     repeat_delay = 250,
-    kb_options = "ctrl:nocaps",
+    kb_options = "ctrl:nocaps,altwin:swap_alt_win",
 })
 
 -- AT translated set 2 keyboard
