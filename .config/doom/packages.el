@@ -15,3 +15,4 @@
 (package! restclient-jq)
 (package! exec-path-from-shell)
 (package! auto-dark)
+(package! kdl-mode)
