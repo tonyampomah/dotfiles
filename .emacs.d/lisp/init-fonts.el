@@ -1,7 +1,7 @@
 ;;; init-fonts.el --- Fonts -*- lexical-binding: t -*-
 ;;; Commentary:
 ;;; Code:
-(setq-default line-spacing 0.3)
+(setq-default line-spacing 0.8)
 
 (defvar kd/fixed-pitch-font "Cascadia Code"
   "The font used for `default' and `fixed-pitch' faces.")
@@ -9,8 +9,8 @@
 (defvar kd/variable-pitch-font "Noto Sans"
   "The font used for `variable-pitch' face.")
 
-(set-face-attribute 'default nil :font kd/fixed-pitch-font :height 140)
-(set-face-attribute 'fixed-pitch nil :font kd/fixed-pitch-font :height 140)
+(set-face-attribute 'default nil :font kd/fixed-pitch-font :height 130)
+(set-face-attribute 'fixed-pitch nil :font kd/fixed-pitch-font :height 130)
 (set-face-attribute 'variable-pitch nil :font kd/variable-pitch-font)
 
 ;; Set the font face based on platform
