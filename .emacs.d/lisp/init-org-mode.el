@@ -5,6 +5,11 @@
 (setq org-gtd-prefix-width 50)
 (setq org-agenda-window-setup 'only-window)
 
+(setq org-agenda-files
+      '("~/org/gtd/inbox.org"
+	"~/org/gtd/tasks.org"
+	"~/org/gtd/calendar"))
+
 ;; Turn on indentation and auto-fill mode for Org files
 (defun kd/org-mode-setup ()
   (org-indent-mode)
@@ -339,34 +344,25 @@
 		 ("\\paragraph{%s}" . "\\paragraph*{%s}")
 		 ("\\subparagraph{%s}" . "\\subparagraph*{%s}"))))
 
-;; (with-eval-after-load 'org-gtd-files
-;;   (setq org-gtd-default-file-name "tasks"))
-
 (use-package org-gtd
   :ensure t
   :after org
   :demand t
   :init
   (setq org-gtd-update-ack "4.0.0")
-
+  (setq org-gtd-directory "~/org/gtd")
+  (setq org-gtd-default-file-name "tasks")
+  (setq org-gtd-tasks-file "~/org/gtd/tasks.org")
+  (setq org-gtd-files
+	'("~/org/gtd/inbox.org"
+	  "~/org/gtd/tasks.org"))
   :custom
-
   (org-todo-keywords '((sequence "TODO(t)" "NEXT(n)" "HOLD(h)" "|" "DONE(d)" "CNCL(c)")))
 
   :config
   (org-edna-mode 1)
   ;; (setq org-agenda-files (list org-gtd-directory))
 
-(setq org-gtd-default-file-name "tasks")
-;; (setq org-gtd-tasks-file "~/gtd/tasks.org")
-  (setq org-gtd-files
-      '("~/org/gtd/inbox.org"
-	"~/org/gtd/tasks.org"))
-
-  (setq org-agenda-files
-        '("~/org/gtd/inbox.org"
-          "~/org/gtd/tasks.org"
-          "~/org/gtd/calendar"))
 
   :bind
   (("C-c d c" . org-gtd-capture)
@@ -468,7 +464,7 @@
       ;;; <leader> n --- notes
   "nf" '(lambda() (interactive) (org-roam-node-find))
   "ng" '(lambda() (interactive) (org-roam-graph))
-  "ni" '(lambda() (interactive) (find-file "~/gtd/inbox.org"))
+  "ni" '(lambda() (interactive) (find-file "~/org/gtd/inbox.org"))
   "nn" '(lambda() (interactive) (org-capture))
   "nt" '(lambda() (interactive) (org-roam-dailies-capture-today))
   "np" 'org-gtd-process-inbox
