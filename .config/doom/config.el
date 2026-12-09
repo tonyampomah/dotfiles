@@ -480,11 +480,11 @@
 (defun tonyampomah/open-robot-report ()
   "Open Robot Framework report and log."
   (interactive)
-  (let* ((report-dir (locate-dominating-file default-directory "report.html"))
+  (let* ((report-dir (locate-dominating-file default-directory "results/report.html"))
          (log-file (and report-dir
-                        (expand-file-name "log.html" report-dir)))
+                        (expand-file-name "results/log.html" report-dir)))
          (report-file (and report-dir
-                           (expand-file-name "report.html" report-dir))))
+                           (expand-file-name "results/report.html" report-dir))))
 
     (when (and log-file (file-exists-p log-file))
       (browse-url log-file))
