@@ -10,11 +10,11 @@ require("modules.general")
 -- Annimations configuration
 require("modules.annimations")
 
--- Input configuration
-require("modules.input")
-
 -- Keybindings
 require("modules.keybindings")
+
+-- Input configuration
+require("modules.input")
 
 -- Window rules
 require("modules.rules")

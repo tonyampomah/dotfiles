@@ -1,6 +1,11 @@
 --#############
 --### INPUT ###
 --#############
+hl.config({
+    input = {
+        resolve_binds_by_sym = 1,
+    },
+})
 
 -- Apple internal keyboard / trackpad
 hl.device({
@@ -37,7 +42,8 @@ hl.device({
     kb_variant = "mac",
     repeat_rate = 80,
     repeat_delay = 300,
-    kb_options = "ctrl:nocaps",
+    -- kb_options = "ctrl:nocaps",
+    kb_options = "ctrl:nocaps,altwin:swap_alt_win",
 })
 
 -- Keychron K1 Max
