@@ -32,7 +32,7 @@ hl.device({
     kb_layout = "gb",
     repeat_rate = 80,
     repeat_delay = 300,
-    kb_options = "ctrl:nocaps",
+    kb_options = "ctrl:nocaps,altwin:swap_alt_win",
 })
 
 -- Keychron Link keyboard
@@ -42,8 +42,7 @@ hl.device({
     kb_variant = "mac",
     repeat_rate = 80,
     repeat_delay = 300,
-    -- kb_options = "ctrl:nocaps",
-    kb_options = "ctrl:nocaps,altwin:swap_alt_win",
+    kb_options = "ctrl:nocaps",
 })
 
 -- Keychron K1 Max

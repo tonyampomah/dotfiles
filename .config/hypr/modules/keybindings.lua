@@ -1,7 +1,7 @@
 --#############################################################################
 --#                                 KEYBINDINGS                                #
 --#############################################################################
-local mainMod = "SUPER"
+local mainMod = "ALT"
 local terminal = "alacritty"
 local fileManager = "nautilus"
 local menu = "fuzzel"
@@ -72,11 +72,11 @@ hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 --#############################################################################
 
 -- Waybar controls
-app("B", "pkill -SIGUSR1 waybar", "ALT + SHIFT")
-app("W", "pkill waybar && waybar &", "ALT + SHIFT")
+app("B", "pkill -SIGUSR1 waybar", "SUPER + SHIFT")
+app("W", "pkill waybar && waybar &", "SUPER + SHIFT")
 
 -- Restore gaps
-app("G", "hyprctl keyword general:gaps_in 10 && hyprctl keyword general:gaps_out 20", "ALT + SHIFT")
+app("G", "hyprctl keyword general:gaps_in 10 && hyprctl keyword general:gaps_out 20", "SUPER + SHIFT")
 
 -- Window management
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.float())
@@ -84,7 +84,7 @@ app("Return", fileManager, mainMod .. " + SHIFT")
 app("E", "wlogout", mainMod .. " + SHIFT")
 
 -- Screenshot
-app("S", 'grim -g "$(slurp -d)" - | wl-copy', "ALT + SHIFT")
+app("S", 'grim -g "$(slurp -d)" - | wl-copy', "SUPER + SHIFT")
 
 -- Move windows to workspaces
 for i = 1, 9 do
@@ -157,8 +157,8 @@ end
 --#############################################################################
 
 -- Theme switching
-app("D", "gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'", "ALT + SUPER")
-app("L", "gsettings set org.gnome.desktop.interface color-scheme 'prefer-light'", "ALT + SUPER")
+app("D", "gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'", mainMod .. " + SUPER")
+app("L", "gsettings set org.gnome.desktop.interface color-scheme 'prefer-light'", mainMod .. " + SUPER")
 
 -- Applications
 local applications = {
@@ -176,7 +176,7 @@ local applications = {
 }
 
 for key, command in pairs(applications) do
-    app(key, command, mainMod .. " + ALT")
+    app(key, command, mainMod .. " + SUPER")
 end
 
 
@@ -201,7 +201,7 @@ for key, command in pairs(repeatingBindings) do
     })
 end
 
--- Fine brightness adjustment with ALT
+-- Fine brightness adjustment with mainMod
 hl.bind(mainMod .. " + XF86MonBrightnessUp",
     hl.dsp.exec_cmd("brightnessctl s 1%+"),
     { repeating = true, locked = true }
@@ -269,4 +269,36 @@ hl.workspace_rule({
 -- Toggle scratchpads
 hl.bind(mainMod .. " + T", hl.dsp.workspace.toggle_special("term"))
 hl.bind(mainMod .. " + M", hl.dsp.workspace.toggle_special("music"))
-hl.bind(mainMod .. " + ALT + V", hl.dsp.workspace.toggle_special("volume"))
+hl.bind(mainMod .. " + SUPER + V", hl.dsp.workspace.toggle_special("volume"))
+--#############################################################################
+--#                     MACOS-STYLE COPY / PASTE SHORTCUTS                    #
+--#############################################################################
+-- hl.bind("SUPER + C", hl.dsp.send_shortcut({
+--     mods = "CTRL",
+--     key = "C"
+-- }))
+
+-- hl.bind("SUPER + X", hl.dsp.send_shortcut({
+--     mods = "CTRL",
+--     key = "X"
+-- }))
+
+-- hl.bind("SUPER + V", hl.dsp.send_shortcut({
+--     mods = "CTRL",
+--     key = "V"
+-- }))
+
+-- hl.bind("SUPER + A", hl.dsp.send_shortcut({
+--     mods = "CTRL",
+--     key = "A"
+-- }))
+
+-- hl.bind("SUPER + Z", hl.dsp.send_shortcut({
+--     mods = "CTRL",
+--     key = "Z"
+-- }))
+
+-- hl.bind("SUPER + SHIFT + Z", hl.dsp.send_shortcut({
+--     mods = "CTRL + SHIFT",
+--     key = "Z"
+-- }))
