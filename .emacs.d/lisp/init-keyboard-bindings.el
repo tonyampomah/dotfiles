@@ -184,7 +184,7 @@
   "oe"  'eshell-toggle
   "oE"  'eshell-toggle
   "ot" 'shell-pop
-  "oT" 'open-terminal-in-projectile-root
+  "oT" 'projectile-run-vterm
   "o-" 'dired-jump
   "oo" 'dired-open-xdg
   )
