@@ -344,6 +344,7 @@
 		 ("\\paragraph{%s}" . "\\paragraph*{%s}")
 		 ("\\subparagraph{%s}" . "\\subparagraph*{%s}"))))
 
+
 (use-package org-gtd
   :ensure t
   :after org
@@ -351,7 +352,6 @@
   :init
   (setq org-gtd-update-ack "4.0.0")
   (setq org-gtd-directory "~/org/gtd")
-  (setq org-gtd-default-file-name "tasks")
   (setq org-gtd-tasks-file "~/org/gtd/tasks.org")
   (setq org-gtd-files
 	'("~/org/gtd/inbox.org"
@@ -360,6 +360,7 @@
   (org-todo-keywords '((sequence "TODO(t)" "NEXT(n)" "HOLD(h)" "|" "DONE(d)" "CNCL(c)")))
 
   :config
+  (setq org-gtd-default-file-name "tasks")
   (org-edna-mode 1)
   ;; (setq org-agenda-files (list org-gtd-directory))
 
