@@ -61,7 +61,7 @@
  '(shell-pop-shell-type (quote ("vterm" "*vterm*" (lambda nil (vterm)))))
  '(shell-pop-window-size 50)
  '(shell-pop-full-span t)
- '(shell-pop-term-shell "/usr/zsh")
+ '(shell-pop-term-shell "/usr/bash")
  '(shell-pop-window-position "bottom"))
 
 
