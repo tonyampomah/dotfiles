@@ -250,21 +250,66 @@ hl.config({
 --#                              SCRATCHPADS                                   #
 --#############################################################################
 
--- Automatically create scratchpad applications
-hl.workspace_rule({
-    workspace = "special:term",
-    on_created_empty = "[float; size 80% 70%; center] kitty",
-})
 
-hl.workspace_rule({
-    workspace = "special:music",
-    on_created_empty = "[float; size 80% 70%; center] kitty -- ncmpcpp",
-})
+--###############################
+--### SPECIAL WORKSPACE APPS ####
+--###############################
 
-hl.workspace_rule({
-    workspace = "special:volume",
-    on_created_empty = "[float; size 80% 80%; center] pavucontrol",
-})
+local workspace_programs = {
+    ["special:term"] = {
+        "kitty",
+        {
+            float = true,
+            size = "80% 70%",
+            center = true,
+        },
+    },
+
+    ["special:music"] = {
+        "kitty -- ncmpcpp",
+        {
+            float = true,
+            size = "80% 70%",
+            center = true,
+        },
+    },
+
+    ["special:volume"] = {
+        "pavucontrol",
+        {
+            float = true,
+            size = "80% 80%",
+            center = true,
+        },
+    },
+}
+
+-- Automatically launch applications in empty special workspaces
+hl.on("workspace.created", function(ws)
+    if not ws.is_empty then
+        return
+    end
+
+    local program = workspace_programs[ws.addressable_name]
+
+    if not program then
+        return
+    end
+
+    local cmd, rules = table.unpack(program)
+
+    -- Copy window rules
+    local launch_rules = {}
+
+    for k, v in pairs(rules) do
+        launch_rules[k] = v
+    end
+
+    -- Launch silently in the corresponding workspace
+    launch_rules.workspace = ws.addressable_name .. " silent"
+
+    hl.exec_cmd(cmd, launch_rules)
+end)
 
 -- Toggle scratchpads
 hl.bind(mainMod .. " + T", hl.dsp.workspace.toggle_special("term"))
@@ -273,32 +318,32 @@ hl.bind(mainMod .. " + SUPER + V", hl.dsp.workspace.toggle_special("volume"))
 --#############################################################################
 --#                     MACOS-STYLE COPY / PASTE SHORTCUTS                    #
 --#############################################################################
--- hl.bind("SUPER + C", hl.dsp.send_shortcut({
---     mods = "CTRL",
---     key = "C"
--- }))
+hl.bind("SUPER + C", hl.dsp.send_shortcut({
+    mods = "CTRL",
+    key = "C"
+}))
 
--- hl.bind("SUPER + X", hl.dsp.send_shortcut({
---     mods = "CTRL",
---     key = "X"
--- }))
+hl.bind("SUPER + X", hl.dsp.send_shortcut({
+    mods = "CTRL",
+    key = "X"
+}))
 
--- hl.bind("SUPER + V", hl.dsp.send_shortcut({
---     mods = "CTRL",
---     key = "V"
--- }))
+hl.bind("SUPER + V", hl.dsp.send_shortcut({
+    mods = "CTRL",
+    key = "V"
+}))
 
--- hl.bind("SUPER + A", hl.dsp.send_shortcut({
---     mods = "CTRL",
---     key = "A"
--- }))
+hl.bind("SUPER + A", hl.dsp.send_shortcut({
+    mods = "CTRL",
+    key = "A"
+}))
 
--- hl.bind("SUPER + Z", hl.dsp.send_shortcut({
---     mods = "CTRL",
---     key = "Z"
--- }))
+hl.bind("SUPER + Z", hl.dsp.send_shortcut({
+    mods = "CTRL",
+    key = "Z"
+}))
 
--- hl.bind("SUPER + SHIFT + Z", hl.dsp.send_shortcut({
---     mods = "CTRL + SHIFT",
---     key = "Z"
--- }))
+hl.bind("SUPER + SHIFT + Z", hl.dsp.send_shortcut({
+    mods = "CTRL + SHIFT",
+    key = "Z"
+}))
