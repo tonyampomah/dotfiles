@@ -2,19 +2,18 @@
 --### MONITORS ###
 --################
 
--- External ultrawide monitor
--- hl.monitor({
---     name = "DP-1",
---     resolution = "3840x1600@75",
---     position = { x = 0, y = 0 },
---     scale = 1.25,
--- })
+-- External LG ultrawide (primary)
+hl.monitor({
+    output = "DP-1",
+    mode = "3840x1600@75",
+    position = "0x0",
+    scale = 1,
+})
 
--- Internal laptop display
+-- Laptop display (right)
 hl.monitor({
     output = "eDP-1",
-    mode     = "preferred",
-    -- resolution = "1920x1200@60",
-    position = "auto",
-    scale = "1.25",
+    mode = "1920x1200@59.95",
+    position = "3840x0",
+    scale = 1.2,
 })
