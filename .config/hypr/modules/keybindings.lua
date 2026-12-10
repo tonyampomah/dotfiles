@@ -2,7 +2,7 @@
 --#                                 KEYBINDINGS                                #
 --#############################################################################
 local mainMod = "ALT"
-local terminal = "alacritty"
+local terminal = "kitty"
 local fileManager = "nautilus"
 local menu = "fuzzel"
 
