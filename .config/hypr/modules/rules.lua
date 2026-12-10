@@ -18,8 +18,8 @@ end
 --#############################
 
 -- Workspace 1: Browsers
-app_workspace("firefox", 1)
-app_workspace("google-chrome", 1)
+app_workspace("org.mozilla.firefox", 1)
+app_workspace("google-chrome-canary", 1)
 app_workspace("brave-browser", 1)
 app_workspace("chromium-browser", 1)
 
@@ -29,12 +29,10 @@ app_workspace("code-oss", 2)
 
 -- Workspace 3: Communication
 app_workspace("teams", 3)
-app_workspace("wasistlos", 3)
-app_workspace("slack", 3)
-app_workspace("Slack", 3)
 
--- Workspace 4: Email
-app_workspace("org.mozilla.Thunderbird", 4)
+app_workspace("wasistlos", 4)
+app_workspace("slack", 4)
+app_workspace("Slack", 4)
 
 -- Workspace 5: Database
 app_workspace("dbeaver", 5)
@@ -56,13 +54,12 @@ app_workspace("libreoffice-math", 7)
 app_workspace("VirtualBox Manager", 8)
 app_workspace("VirtualBox Machine", 8)
 
--- Workspace 9: Gaming
-app_workspace("Steam", 9)
+-- Workspace 9: Email
+app_workspace("org.mozilla.Thunderbird", 9)
 
--- Workspace 10: Music
-app_workspace("org.gnome.Rhythmbox3", 10)
+-- Workspace 10: Gaming & Dj
+app_workspace("Steam", 10)
 app_workspace("Mixxx", 10)
-
 
 --#############################
 --### OPTIONAL OPACITY ########
