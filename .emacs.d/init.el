@@ -105,6 +105,7 @@
 (require 'init-finance)
 (require 'init-org-mode)
 (require 'init-kdl)
+(require 'init-lua)
 
 ;; Applications
 (kd/leader-key-def
