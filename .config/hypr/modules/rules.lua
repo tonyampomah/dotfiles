@@ -31,6 +31,7 @@ app_workspace("code-oss", 2)
 app_workspace("teams", 3)
 
 app_workspace("wasistlos", 4)
+app_workspace("com.rtosta.zapzap", 4)
 app_workspace("slack", 4)
 app_workspace("Slack", 4)
 
@@ -55,7 +56,7 @@ app_workspace("VirtualBox Manager", 8)
 app_workspace("VirtualBox Machine", 8)
 
 -- Workspace 9: Email
-app_workspace("org.mozilla.Thunderbird", 9)
+app_workspace("net.thunderbird.Thunderbird", 9)
 
 -- Workspace 10: Gaming & Dj
 app_workspace("Steam", 10)
