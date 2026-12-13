@@ -3,6 +3,7 @@
 --#################
 
 hl.on("hyprland.start", function()
+    hl.exec_cmd("~/.config/hypr/clamshell.sh check")
 
     -- Start graphical session
     hl.exec_cmd("systemctl --user start graphical-session.target")

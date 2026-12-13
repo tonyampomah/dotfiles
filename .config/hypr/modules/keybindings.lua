@@ -230,13 +230,9 @@ end
 --#############################################################################
 --#                            MISC CONFIGURATION                              #
 --#############################################################################
-
 -- Clamshell mode
--- Lid opened:
--- hl.bind("switch:off:Lid Switch", hl.dsp.exec_cmd("~/.config/hypr/lid.sh open"))
-
--- Lid closed:
--- hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("~/.config/hypr/lid.sh close"))
+hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("~/.config/hypr/clamshell.sh close"))
+hl.bind("switch:off:Lid Switch", hl.dsp.exec_cmd("~/.config/hypr/clamshell.sh open"))
 
 -- Focus through fullscreen windows
 hl.config({
