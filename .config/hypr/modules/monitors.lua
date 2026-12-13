@@ -15,5 +15,5 @@ hl.monitor({
     output = "eDP-1",
     mode = "1920x1200@59.95",
     position = "3840x0",
-    scale = 1.2,
+    scale = 1,
 })
