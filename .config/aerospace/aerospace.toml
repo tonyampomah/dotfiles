@@ -198,6 +198,10 @@ if.app-id = 'com.figma.Desktop'
 run = "move-node-to-workspace 1"
 
 [[on-window-detected]]
+if.app-id = 'app.responsively'
+run = "move-node-to-workspace 1"
+
+[[on-window-detected]]
 if.app-id = 'org.gnu.Emacs'
 run = "move-node-to-workspace 2"
 
@@ -215,56 +219,56 @@ run = "move-node-to-workspace 3"
 
 [[on-window-detected]]
 if.app-id = 'com.tinyspeck.slackmacgap'
-run = "move-node-to-workspace 4"
+run = "move-node-to-workspace 3"
 
 [[on-window-detected]]
 if.app-id = 'net.whatsapp.WhatsApp'
-run = "move-node-to-workspace 4"
+run = "move-node-to-workspace 3"
 
 [[on-window-detected]]
 if.app-id = 'com.tinyapp.TablePlus'
-run = "move-node-to-workspace 5"
+run = "move-node-to-workspace 4"
 
 [[on-window-detected]]
 if.app-id = 'com.insomnia.app'
-run = "move-node-to-workspace 6"
+run = "move-node-to-workspace 5"
 
 [[on-window-detected]]
 if.app-id = 'com.postmanlabs.mac'
-run = "move-node-to-workspace 6"
+run = "move-node-to-workspace 5"
 
 [[on-window-detected]]
 if.app-id = 'org.jw.jwlibrary'
-run = "move-node-to-workspace 7"
+run = "move-node-to-workspace 6"
 
 [[on-window-detected]]
 if.app-id = 'com.microsoft.Powerpoint'
-run = "move-node-to-workspace 7"
+run = "move-node-to-workspace 6"
 
 [[on-window-detected]]
 if.app-id = 'com.microsoft.Word'
-run = "move-node-to-workspace 7"
+run = "move-node-to-workspace 6"
 
 [[on-window-detected]]
 if.app-id = 'com.microsoft.Excel'
-run = "move-node-to-workspace 7"
-
-[[on-window-detected]]
-if.app-id = 'app.responsively'
-run = "move-node-to-workspace 8"
+run = "move-node-to-workspace 6"
 
 [[on-window-detected]]
 if.app-id = 'com.microsoft.Outlook'
-run = "move-node-to-workspace 9"
+run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
 if.app-id = 'com.apple.mail'
-run = "move-node-to-workspace 9"
+run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
 if.app-id = 'org.mozilla.thunderbird'
-run = "move-node-to-workspace 9"
+run = "move-node-to-workspace 7"
+
+[[on-window-detected]]
+if.app-id = 'com.serato.seratodj'
+run = "move-node-to-workspace 8"
 
 [[on-window-detected]]
 if.app-id = 'com.apple.Music'
-run = "move-node-to-workspace 0"
+run = "move-node-to-workspace 9"
