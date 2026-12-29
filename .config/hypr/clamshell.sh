@@ -39,7 +39,7 @@ case "$1" in
     open)
         # Restore internal display
         hyprctl eval \
-            "hl.monitor({ output = \"$INTERNAL_DISPLAY\", disabled = false, mode = \"preferred\", position = \"auto\", scale = 1 })" \
+            "hl.monitor({ output = \"$INTERNAL_DISPLAY\", disabled = false, mode = \"preferred\", position = \"auto\", scale = 1.25 })" \
             >/dev/null 2>&1
         ;;
 
