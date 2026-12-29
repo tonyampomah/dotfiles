@@ -1,0 +1,33 @@
+# ################################
+# Appearance
+# ################################
+
+font_size 15.0
+font_family Cascadia Code
+
+modify_font cell_height 150%
+
+confirm_os_window_close -1
+
+# ################################
+# Keyboard shortcuts
+# ################################
+
+map super+c copy_to_clipboard
+map super+v paste_from_clipboard
+
+map alt+c copy_to_clipboard
+map alt+v paste_from_clipboard
+
+map ctrl+c copy_to_clipboard
+map super+shift+c send_text all \x03
+map ctrl+v paste_from_clipboard
+
+# ################################
+# Automatic light/dark themes
+# ################################
+
+# Kitty automatically loads:
+# light-theme.auto.conf
+# dark-theme.auto.conf
+# no-preference-theme.auto.conf
