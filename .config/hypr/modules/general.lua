@@ -33,7 +33,8 @@ hl.config({
 
     -- Scrolling layout
     scrolling = {
-        fullscreen_on_one_column = true,
+	 column_width = 0.5,
+	 direction = "right"
     },
 
     -- Decoration

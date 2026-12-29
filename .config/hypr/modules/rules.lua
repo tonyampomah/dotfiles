@@ -81,7 +81,6 @@ app_workspace("Mixxx", 10)
 --#############################
 --### WORKSPACE CONFIGURATION ##
 --#############################
-
 -- Workspace 1: Default scrolling layout
 hl.workspace_rule({
     workspace = "1",
