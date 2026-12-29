@@ -29,38 +29,40 @@ app_workspace("code-oss", 2)
 
 -- Workspace 3: Communication
 app_workspace("teams", 3)
+app_workspace("wasistlos", 3)
+app_workspace("com.rtosta.zapzap", 3)
+app_workspace("slack", 3)
+app_workspace("Slack", 3)
 
-app_workspace("wasistlos", 4)
-app_workspace("com.rtosta.zapzap", 4)
-app_workspace("slack", 4)
-app_workspace("Slack", 4)
+-- Workspace 4: Database
+app_workspace("dbeaver", 4)
 
--- Workspace 5: Database
-app_workspace("dbeaver", 5)
-
--- Workspace 6: API development
+-- Workspace 5: API development
 app_workspace("insomnia", 6)
 
--- Workspace 7: Productivity
-app_workspace("calibre-gui", 7)
-app_workspace("libreoffice-writer", 7)
-app_workspace("libreoffice-calc", 7)
-app_workspace("libreoffice-base", 7)
-app_workspace("libreoffice-draw", 7)
-app_workspace("libreoffice-impress", 7)
-app_workspace("libreoffice-startcenter", 7)
-app_workspace("libreoffice-math", 7)
+-- Workspace 6: Productivity
+app_workspace("calibre-gui", 6)
+app_workspace("libreoffice-writer", 6)
+app_workspace("libreoffice-calc", 6)
+app_workspace("libreoffice-base", 6)
+app_workspace("libreoffice-draw", 6)
+app_workspace("libreoffice-impress", 6)
+app_workspace("libreoffice-startcenter", 6)
+app_workspace("libreoffice-math", 6)
 
--- Workspace 8: Virtual machines
+-- Workspace 7: Email
+app_workspace("net.thunderbird.Thunderbird", 7)
+
+-- Workspace 8: DJ
 app_workspace("VirtualBox Manager", 8)
 app_workspace("VirtualBox Machine", 8)
+app_workspace("Mixxx", 8)
 
--- Workspace 9: Email
-app_workspace("net.thunderbird.Thunderbird", 9)
+-- Workspace 9: Music
+app_workspace("org.gnome.Rhythmbox3", 9)
 
--- Workspace 10: Gaming & Dj
+-- Workspace 10: Gaming
 app_workspace("Steam", 10)
-app_workspace("Mixxx", 10)
 
 --#############################
 --### OPTIONAL OPACITY ########
